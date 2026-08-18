@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thread Context Link for Reddit Privacy Policy</title>
+    <style>
+      :root { color-scheme: light dark; font-family: system-ui, -apple-system, sans-serif; }
+      body { margin: 0; background: #f5f7fb; color: #172033; }
+      main { max-width: 780px; margin: 0 auto; padding: 56px 24px 80px; }
+      article { padding: 38px; border: 1px solid #d9e0eb; border-radius: 22px; background: #fff; box-shadow: 0 14px 36px rgba(23, 32, 51, .08); }
+      h1 { margin: 0 0 8px; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.035em; }
+      h2 { margin-top: 30px; font-size: 1.15rem; }
+      p { line-height: 1.65; }
+      code { padding: .1em .35em; border-radius: 5px; background: rgba(148, 163, 184, .18); }
+      .date { color: #64748b; }
+      @media (prefers-color-scheme: dark) { body { background: #0f172a; color: #e2e8f0; } article { background: #172033; border-color: #334155; } .date { color: #94a3b8; } }
+    </style>
+  </head>
+  <body>
+    <main><article>
+      <h1>Thread Context Link for Reddit Privacy Policy</h1>
+      <p class="date">Effective August 18, 2026 · Version 0.1.0</p>
+      <p>Thread Context Link for Reddit has one purpose: after an explicit toolbar click, copy a selected Reddit comment's ordinary permalink with Reddit's native parent-context parameter.</p>
+      <h2>Data processed</h2>
+      <p>When the user activates the extension and selects a Reddit comment, the extension processes the active Reddit page URL and the selected comment's existing permalink or identifier. These values are website content and browsing activity. They are used only to construct the requested parent-aware Reddit URL in the current browser tab.</p>
+      <p>The extension does not read or copy the comment's text, author, votes, account identity, cookies, or login state.</p>
+      <h2>Storage, transmission, and sharing</h2>
+      <p>All processing occurs locally in the active browser tab. Thread Context Link does not collect, transmit, sell, share, or retain page URLs, comment identifiers, comment content, or the resulting link. It has no developer-operated server, analytics, advertising, account system, OAuth integration, network requests, or remote code.</p>
+      <h2>Clipboard</h2>
+      <p>The extension writes one generated Reddit context URL to the operating system clipboard only after the user explicitly selects a comment. It never reads clipboard contents.</p>
+      <h2>Site access</h2>
+      <p>The extension uses <code>activeTab</code> and <code>scripting</code>, so access is temporary and begins only after the user clicks the toolbar icon. Before injecting its packaged code, it verifies that the active page uses HTTPS and is hosted at <code>reddit.com</code> or one of its subdomains. It refuses other and lookalike domains. No persistent host permission is requested.</p>
+      <h2>Retention and deletion</h2>
+      <p>The extension maintains no database, local history, or stored settings. The selected comment metadata exists only in page memory while the action is being completed. Choosing a comment, pressing Esc, closing the tab, or navigating the page removes the temporary selection interface and discards that state.</p>
+      <h2>Third-party service</h2>
+      <p>The generated link points directly to Reddit and uses Reddit's native <code>context</code> URL parameter. The extension does not redirect the recipient through a developer-controlled service. Reddit's own privacy practices apply when a user or recipient visits Reddit.</p>
+      <h2>Changes</h2>
+      <p>If a future version changes how data is processed, this policy and Chrome Web Store disclosures will be updated before that version is distributed.</p>
+      <h2>Contact</h2>
+      <p>For privacy or support questions, use the developer contact address shown on the extension's Chrome Web Store listing.</p>
+    </article></main>
+  </body>
+</html>
